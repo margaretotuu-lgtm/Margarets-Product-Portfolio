@@ -8,4 +8,7 @@ I'm a Product Manager with a background leading tech teams and collaborating acr
 • Current focus: Building an unreleased SaaS platform focused on search, ranking, and AI-assisted workflows.
 
 • Looking for: Full-time remote PM roles with international teams (open to starting on a full-time contractor setup).
-• Connect: LinkedIn · Email
+
+• Connect: LinkedIn · 
+
+Email: mailto:margaretotuu@gmail.com
