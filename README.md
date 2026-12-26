@@ -9,4 +9,4 @@ I'm a Product Manager with a background leading tech teams and collaborating acr
 
 • Looking for: Full-time remote PM roles with international teams (open to starting on a full-time contractor setup).
 
-* **Connect:**[Linkedin](https://www.linkedin.com/in/ijeomaotuu) .  [Email](mailto:margaretotuu@gmail.com)
+**Connect:**.[Linkedin](https://www.linkedin.com/in/ijeomaotuu) .  [Email](mailto:margaretotuu@gmail.com)
