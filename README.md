@@ -11,4 +11,4 @@ I'm a Product Manager with a background leading tech teams and collaborating acr
 
 Connect:  [https://www.linkedin.com/in/ijeomaotuu]
 
-[Email: mailto:margaretotuu@gmail.com]
+[Email](mailto:margaretotuu@gmail.com)
